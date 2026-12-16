@@ -8,7 +8,6 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.level.block.Block;
 
 public class ModItemGroups {
 
@@ -31,10 +30,6 @@ public class ModItemGroups {
                     entries.accept(ModBlocks.LUCK_BLOCK_POCKET_FLY);
                     entries.accept(ModBlocks.LUCK_BLOCK_POCKET_FAIRY);
                     entries.accept(ModBlocks.LUCK_BLOCK_POCKET_ELETRIC);
-
-                    for (Block block : ModBlocks.getAllLockedBlocks()) {
-                        entries.accept(block);
-                    }
                 })
                 .build());
     }
